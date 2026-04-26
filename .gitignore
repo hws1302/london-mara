@@ -1,0 +1,7 @@
+data/
+output/*
+!output/projected_with_map_2026.gif
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
